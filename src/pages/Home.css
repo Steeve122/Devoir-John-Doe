@@ -1,0 +1,119 @@
+/* HERO SECTION */
+.hero {
+  height: 450px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5); /* fondu noir */
+}
+
+.hero-content {
+  position: relative;
+  text-align: center;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.hero h2 {
+  font-size: 22px;
+  margin: 10px 0 20px;
+}
+
+.hero-btn {
+  background: #d42e2e;
+  border: none;
+  padding: 12px 25px;
+  color: white;
+  font-size: 18px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero-btn:hover {
+  background: #a82121;
+}
+
+/* SECTION CARTE */
+.home-container {
+  display: flex;
+  justify-content: center;
+  margin-top: -40px; /* remonte la carte sous l’image */
+  padding-bottom: 50px;
+}
+
+.card {
+  width: 80%;
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  display: flex;
+  gap: 40px;
+}
+
+/* Colonnes */
+.column {
+  width: 50%;
+}
+
+h2 {
+  margin-bottom: 5px;
+}
+
+.title-line {
+  height: 3px;
+  background: #1976d2;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+/* Image */
+.about-img {
+  width: 100%;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+/* Skills */
+.skill {
+  margin-bottom: 20px;
+}
+
+.skill span {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.skill-bar {
+  width: 100%;
+  height: 10px;
+  background: #e9ecef;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.level {
+  height: 100%;
+  border-radius: 5px;
+}
+
+.html { width: 90%; background: #e74c3c; }
+.css { width: 80%; background: #00bcd4; }
+.js { width: 70%; background: #f1c40f; }
+.php { width: 60%; background: #2e7d32; }
+.react { width: 50%; background: #1976d2; }

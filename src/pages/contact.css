@@ -1,0 +1,91 @@
+.contact {
+    text-align: center;
+    padding-top: 40px;
+  }
+  
+  .contact-subtitle {
+    margin-top: 5px;
+    color: #555;
+  }
+  
+  .title-line {
+    width: 80px;
+    height: 3px;
+    background: #1e88e5;
+    margin: 15px auto 40px auto;
+    border-radius: 5px;
+  }
+  
+  .contact-container {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+  
+  .contact-box {
+    width: 50%;
+  }
+  
+  .contact-box h2 {
+    text-align: left;
+  }
+  
+  .line {
+    width: 100%;
+    height: 3px;
+    background: #1e88e5;
+    margin: 10px 0 20px 0;
+    border-radius: 5px;
+  }
+  
+  /* FORMULAIRE */
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  form input,
+  form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  form textarea {
+    height: 150px;
+  }
+  
+  form button {
+    padding: 10px 20px;
+    background: #1e88e5;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  form button:hover {
+    background: #166dc2;
+  }
+  
+  /* COORDONNEES */
+  .contact-info {
+    text-align: left;
+    margin-bottom: 20px;
+  }
+  
+  .map {
+    width: 100%;
+    height: 250px;
+    border: none;
+    border-radius: 8px;
+  }
+  

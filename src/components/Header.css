@@ -1,0 +1,38 @@
+.header {
+    width: 100%;
+    height: 45px;
+  
+    background: #0f0f0f; /* comme ton header */
+    border-bottom: 1px solid #1c1c1c; /* fine border identique à l'image */
+  
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  
+    padding: 0 20px;
+  
+    font-family: "Arial", sans-serif;
+  }
+  
+  .header-left {
+    color: #eaeaea;
+    font-size: 12px;
+    letter-spacing: 1px;
+  }
+  
+  .header-right {
+    display: flex;
+    gap: 18px;
+  }
+  
+  .header-right a {
+    color: #cfcfcf;
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 1px;
+  }
+  
+  .header-right a:hover {
+    color: white;
+  }
+  
